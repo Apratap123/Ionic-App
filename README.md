@@ -21,12 +21,6 @@ This is a cross-platform mobile application built with the Ionic Framework and C
 - **Native Runtime**: Capacitor (Bridges web code to native Android/iOS without using Cordova)
 - **Version Control**: Git & GitHub
 
-## Next Steps
-- Obtain the native `.aar` Android SDK file for AEPS.
-- Write a custom Capacitor Plugin to bridge the Ionic Angular app with the native Android SDK.
-- Fire the SDK via the established `onAepsClick()` function.
-- Build the final `.apk` file for testing.
-
 ## How to Run Locally
 1. Run `npm install` to install dependencies.
 2. Run `ionic serve` to view the app in the browser.
